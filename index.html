@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Streaming Site</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Hi Sanskaar 👋<br>What's the movie of the day?</h1>
+
+<input id="url" placeholder="Paste movie link here">
+<button onclick="playVideo()">Stream</button>
+
+<div class="playerWrap">
+  <select id="quality">
+    <button id="captionBtn">CC</button>
+  <option value="-1">Auto</option>
+</select>
+  <video id="player" controls preload="auto"></video>
+  <track id="captions" kind="subtitles" srclang="en" label="English" default>
+  <div id="previewBox"></div>
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
